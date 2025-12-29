@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cuteness 🥺</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="container">
+  <div class="card cute-card">
+<div class="avatar">
+  <img src="https://static.vecteezy.com/system/resources/thumbnails/046/435/659/small/cute-cartoon-girl-with-pink-hair-illustration-isolated-on-transparent-background-png.png" alt="Cute Avatar">
+</div>
+    <h1>Waitttt 🥺👉👈</h1>
+    <p id="typeText" data-text="Tum itni cute kyun ho 😭💖"></p>
+
+    
+
+    <!-- BUTTON -->
+    <button class="btn" onclick="openCuteness()">More Cuteness 😍</button>
+    <br><br>
+    
+
+  </div>
+</div>
+
+<script>
+function openCuteness() {
+  window.location.href = "morecuteness.html";
+}
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const p = document.getElementById("typeText");
+  const text = p.getAttribute("data-text");
+  let index = 0;
+
+  function typeEffect() {
+    if (index < text.length) {
+      p.innerHTML += text.charAt(index);
+      index++;
+      setTimeout(typeEffect, 60); // speed (ms)
+    }
+  }
+
+  typeEffect();
+});
+</script>
+
+</body>
+</html>

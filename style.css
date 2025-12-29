@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #2a002a, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  border-radius: 30px;
+  padding: 40px 25px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 0 40px rgba(255,0,150,0.3);
+  animation: fade 1s ease;
+}
+
+h1 {
+  color: #ff7eb3;
+  margin-bottom: 15px;
+}
+
+p {
+  opacity: 0.85;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 35px;
+  border-radius: 40px;
+  background: linear-gradient(45deg, #ff4da6, #ff0066);
+  color: white;
+  text-decoration: none;
+  box-shadow: 0 10px 25px rgba(255,0,100,0.5);
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cute-card {
+  border: 2px solid rgba(255, 126, 179, 0.4);
+}
+
+.emoji-row {
+  font-size: 1.8rem;
+  margin: 15px 0 25px;
+}
+
+.heart {
+  position: fixed;
+  bottom: 0;
+  font-size: 2rem;
+  animation: floatUp linear forwards;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+}
+.cute-img-box {
+  margin: 20px 0;
+}
+
+.cute-img-box img {
+  width: 180px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(255, 0, 150, 0.4);
+}
+.card {
+  position: relative;
+  padding-top: 80px; /* avatar space */
+}
+
+/* CIRCLE IMAGE */
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #ff4da6, #ff0066);
+  padding: 5px;
+  position: absolute;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 30px rgba(255, 0, 150, 0.6);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Cute pulse animation (video vibe) */
+.avatar {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% { transform: translateX(-50%) scale(1); }
+  50% { transform: translateX(-50%) scale(1.05); }
+  100% { transform: translateX(-50%) scale(1); }
+}

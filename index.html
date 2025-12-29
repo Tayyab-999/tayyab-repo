@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hey Beautiful ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="container">
+  <div class="card">
+    <div class="avatar">
+  <img src="https://static.vecteezy.com/system/resources/thumbnails/046/435/659/small/cute-cartoon-girl-with-pink-hair-illustration-isolated-on-transparent-background-png.png" alt="Cute Avatar">
+</div>
+    <h1>Hey Beautiful 💖</h1>
+    <p id="typeText" data-text="I made something special for you"></p>
+
+    <a href="messege.html" class="btn">Start 💌</a>
+  </div>
+</div>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const p = document.getElementById("typeText");
+  const text = p.getAttribute("data-text");
+  let index = 0;
+
+  function typeEffect() {
+    if (index < text.length) {
+      p.innerHTML += text.charAt(index);
+      index++;
+      setTimeout(typeEffect, 60); // speed (ms)
+    }
+  }
+
+  typeEffect();
+});
+</script>
+
+</body>
+</html>
